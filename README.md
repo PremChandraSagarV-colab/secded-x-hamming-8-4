@@ -1,5 +1,7 @@
 # SECDED-X: Extended Hamming (8,4) Self-Correcting Digital Communication System
 
+**Live Interactive Simulator (GitHub Pages):** https://premchandrasagarv-colab.github.io/secded-x-hamming-8-4/
+
 **Design, Optimization, and Comparative Analysis of an Extended Hamming-Based Self-Correcting Digital Communication System with Double-Error Detection (ADLD PBL Research Project)**
 
 This repository is a complete, submission-ready hardware research package containing:
