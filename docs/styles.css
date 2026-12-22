@@ -352,7 +352,7 @@ code {
   overflow-x: auto;
 }
 #flowSvg { width: 100%; min-width: 760px; height: auto; display: block; color: var(--cyan); }
-.stage-box { fill: var(--card); stroke: var(--border); stroke-width: 1.5; transition: stroke 0.2s, fill 0.2s; }
+.stage-box { fill: var(--card); stroke: var(--border); stroke-width: 1.5; transition: stroke 0.2s; }
 .stage-box.ok { stroke: var(--emerald); }
 .stage-box.warn { stroke: var(--amber); }
 .stage-box.err { stroke: var(--rose); }
