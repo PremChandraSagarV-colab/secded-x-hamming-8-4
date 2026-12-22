@@ -1,0 +1,261 @@
+{
+  "hamming_7_4": {
+    "total": 464,
+    "err0_total": 16,
+    "err0_exact": 16,
+    "err1_total": 112,
+    "err1_corrected": 112,
+    "err2_total": 336,
+    "err2_detected_uncorrectable": 0,
+    "err2_silent_miscorrect": 336,
+    "err2_exact": 0
+  },
+  "secded_8_4": {
+    "total": 592,
+    "err0_total": 16,
+    "err0_exact": 16,
+    "err0_accepted": 16,
+    "err1_total": 128,
+    "err1_corrected": 128,
+    "err1_data_pos_total": 112,
+    "err1_parity_pos_total": 16,
+    "err1_classified_single_or_parity": 128,
+    "err2_total": 448,
+    "err2_detected": 448,
+    "err2_blocked_correction": 448,
+    "err2_silent_error": 0
+  },
+  "secded_3bit_limitation": {
+    "total": 896,
+    "misclassified_as_single": 784,
+    "misclassified_as_parity": 112,
+    "misclassified_as_no_error": 0,
+    "flagged_as_double": 0,
+    "data_accidentally_correct": 0
+  },
+  "code_properties": {
+    "hamming_7_4": {
+      "data_bits": 4,
+      "parity_bits": 3,
+      "codeword_bits": 7,
+      "code_rate": 0.5714,
+      "overhead_percent": 75.0,
+      "min_hamming_distance": 3
+    },
+    "secded_8_4": {
+      "data_bits": 4,
+      "parity_bits": 4,
+      "codeword_bits": 8,
+      "code_rate": 0.5,
+      "overhead_percent": 100.0,
+      "min_hamming_distance": 4
+    }
+  },
+  "faculty_demos": {
+    "demo_1_no_error": {
+      "d": "1011",
+      "err": [],
+      "secded": {
+        "s1": 0,
+        "s2": 0,
+        "s3": 0,
+        "q": 0,
+        "syndrome": 0,
+        "syndrome_bin": "000",
+        "no_error": 1,
+        "single_err": 0,
+        "parity_err": 0,
+        "double_err": 0,
+        "safe_valid": 1,
+        "corrected_word": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "d_out": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "NO_ERROR"
+      }
+    },
+    "demo_2_single_pos3": {
+      "d": "1011",
+      "err": [
+        3
+      ],
+      "secded": {
+        "s1": 1,
+        "s2": 1,
+        "s3": 0,
+        "q": 1,
+        "syndrome": 3,
+        "syndrome_bin": "011",
+        "no_error": 0,
+        "single_err": 1,
+        "parity_err": 0,
+        "double_err": 0,
+        "safe_valid": 1,
+        "corrected_word": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "d_out": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "SINGLE_ERR_CORRECTED"
+      }
+    },
+    "demo_3_double_pos3_5": {
+      "d": "1011",
+      "err": [
+        3,
+        5
+      ],
+      "hamming": {
+        "s1": 0,
+        "s2": 1,
+        "s3": 1,
+        "syndrome": 6,
+        "syndrome_bin": "110",
+        "error_flagged": 1,
+        "corrected_word": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "d_out": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "status": "CORRECTED"
+      },
+      "secded": {
+        "s1": 0,
+        "s2": 1,
+        "s3": 1,
+        "q": 0,
+        "syndrome": 6,
+        "syndrome_bin": "110",
+        "no_error": 0,
+        "single_err": 0,
+        "parity_err": 0,
+        "double_err": 1,
+        "safe_valid": 0,
+        "corrected_word": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "d_out": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "DOUBLE_ERR_DETECTED"
+      }
+    },
+    "demo_4_parity_pos8": {
+      "d": "1011",
+      "err": [
+        8
+      ],
+      "secded": {
+        "s1": 0,
+        "s2": 0,
+        "s3": 0,
+        "q": 1,
+        "syndrome": 0,
+        "syndrome_bin": "000",
+        "no_error": 0,
+        "single_err": 0,
+        "parity_err": 1,
+        "double_err": 0,
+        "safe_valid": 1,
+        "corrected_word": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "d_out": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "status": "PARITY_BIT_ERR"
+      }
+    },
+    "demo_5_triple_pos1_2_3": {
+      "d": "1011",
+      "err": [
+        1,
+        2,
+        3
+      ],
+      "secded": {
+        "s1": 0,
+        "s2": 0,
+        "s3": 0,
+        "q": 1,
+        "syndrome": 0,
+        "syndrome_bin": "000",
+        "no_error": 0,
+        "single_err": 0,
+        "parity_err": 1,
+        "double_err": 0,
+        "safe_valid": 1,
+        "corrected_word": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "d_out": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "PARITY_BIT_ERR"
+      }
+    }
+  }
+}

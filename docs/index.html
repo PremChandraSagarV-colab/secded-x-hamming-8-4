@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SECDED-X — Extended Hamming (8,4) Self-Correcting Communication System</title>
+  <meta name="description" content="Interactive digital logic simulator, side-by-side Hamming (7,4) vs SECDED (8,4) comparison, exhaustive 1,952-case verification suite, and Logisim Evolution circuit files." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">SX</span>
+        <div>
+          <span class="brand-name">SECDED-X</span>
+          <span class="brand-sub">ADLD PBL Research Lab</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#simulator">Simulator</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#hardware">Gate Overhead</a>
+        <a href="#equations">Equations</a>
+        <a href="#downloads">Downloads</a>
+      </nav>
+      <button id="themeToggle" class="btn-icon" title="Toggle light/dark theme" aria-label="Toggle theme">
+        <span id="themeIcon">☀</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-cyan">Extended Hamming (8,4)</span>
+        <span class="badge badge-emerald">Logisim Evolution 3.8+ / 4.0+</span>
+        <span class="badge badge-amber">1,952 Netlist &amp; Logic Tests Verified</span>
+      </div>
+      <h1>Self-Correcting Digital Communication System with <span class="gradient-text">Double-Error Detection</span></h1>
+      <p class="hero-lead">
+        Interactive hardware simulation and comparative evaluation of <strong>SECDED (8,4)</strong> versus conventional
+        <strong>Hamming (7,4)</strong> — demonstrating why an overall parity bit prevents silent data miscorrection on double-bit faults.
+      </p>
+      <div class="hero-actions">
+        <a href="#simulator" class="btn btn-primary">Launch Live Fault Demo</a>
+        <a href="#downloads" class="btn btn-secondary">Download .circ Files</a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-val emerald">128 / 128</div>
+          <div class="kpi-lbl">1-Bit Errors Corrected (SECDED)</div>
+          <div class="kpi-sub">100.0% across all 16 messages</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val cyan">448 / 448</div>
+          <div class="kpi-lbl">2-Bit Errors Detected &amp; Blocked</div>
+          <div class="kpi-sub">0 silent miscorrections (vs 336 in 7,4)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val amber">+64.1%</div>
+          <div class="kpi-lbl">2-Input Gate Equivalent Overhead</div>
+          <div class="kpi-sub">64 vs 39 eq. gates (46 vs 25 raw)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val rose">0 / 896</div>
+          <div class="kpi-lbl">3-Bit Errors Flagged (Honest Limit)</div>
+          <div class="kpi-sub">All 3-bit faults alias to odd parity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULATOR -->
+    <section id="simulator" class="section">
+      <div class="section-head">
+        <h2>Interactive Fault-Injection &amp; Comparison Simulator</h2>
+        <p>Toggle any input bit or inject channel faults across positions 1–8. Both circuits execute the exact gate-level Boolean equations in real time.</p>
+      </div>
+
+      <div class="preset-bar">
+        <span class="preset-label">Faculty Demo Presets:</span>
+        <button class="chip" data-preset="demo1">1. No Error (1011)</button>
+        <button class="chip" data-preset="demo2">2. Single Error · Pos 3</button>
+        <button class="chip chip-hot" data-preset="demo3">3. Double Error · Pos 3 &amp; 5</button>
+        <button class="chip" data-preset="demo4">4. Parity Error · Pos 8</button>
+        <button class="chip chip-warn" data-preset="demo5">5. 3-Bit Limit · Pos 1, 2, 3</button>
+        <button class="chip" id="btnRandom">Random</button>
+        <button class="chip" id="btnClearErrors">Clear Faults</button>
+      </div>
+
+      <div class="sim-card">
+        <!-- Input Nibble + Live Codeword -->
+        <div class="input-row">
+          <div class="input-group">
+            <div class="group-title">TX Data Input (4-bit Nibble)</div>
+            <div class="bit-buttons" id="dataButtons">
+              <button class="bit-btn" data-bit="0"><span class="bit-name">D1</span><span class="bit-val">1</span><span class="bit-pos">MSB</span></button>
+              <button class="bit-btn" data-bit="1"><span class="bit-name">D2</span><span class="bit-val">0</span><span class="bit-pos">bit 2</span></button>
+              <button class="bit-btn" data-bit="2"><span class="bit-name">D3</span><span class="bit-val">1</span><span class="bit-pos">bit 1</span></button>
+              <button class="bit-btn" data-bit="3"><span class="bit-name">D4</span><span class="bit-val">1</span><span class="bit-pos">LSB</span></button>
+            </div>
+            <div class="nibble-meta">
+              Binary: <code id="txBin">1011</code> &nbsp;|&nbsp; Hex: <code id="txHex">0xB</code> &nbsp;|&nbsp; Dec: <code id="txDec">11</code>
+            </div>
+          </div>
+
+          <div class="input-group channel-group">
+            <div class="group-title">8-Bit Transmission Channel — Click Any Bit to Inject/Clear Fault (E1–E8)</div>
+            <div class="channel-grid" id="channelGrid"></div>
+            <div class="channel-legend">
+              <span><i class="dot dot-clean"></i>Clean</span>
+              <span><i class="dot dot-fault"></i>Injected Fault</span>
+              <span><i class="dot dot-fixed"></i>SECDED Flipped</span>
+              <span><i class="dot dot-parity"></i>Overall Parity P0</span>
+              <span class="err-count-pill">Active Faults: <strong id="faultCount">0</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live SVG Dataflow Diagram -->
+        <div class="diagram-wrap">
+          <svg id="flowSvg" viewBox="0 0 1040 200" role="img" aria-label="Live SECDED signal flow diagram">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor"></path>
+              </marker>
+            </defs>
+            <!-- Wires -->
+            <line id="w1" x1="130" y1="90" x2="175" y2="90" class="wire" marker-end="url(#arrow)" />
+            <line id="w2" x1="315" y1="90" x2="360" y2="90" class="wire" marker-end="url(#arrow)" />
+            <line id="w3" x1="500" y1="90" x2="545" y2="90" class="wire" marker-end="url(#arrow)" />
+            <line id="w4" x1="685" y1="90" x2="730" y2="90" class="wire" marker-end="url(#arrow)" />
+            <line id="w5" x1="870" y1="90" x2="910" y2="90" class="wire" marker-end="url(#arrow)" />
+            <!-- Bypass bus for R3,R5,R6,R7 -->
+            <path d="M 430 135 L 430 175 L 800 175 L 800 138" fill="none" class="wire-bypass" marker-end="url(#arrow)" />
+            <text x="615" y="168" text-anchor="middle" class="svg-sub">Received Data Bus (R3, R5, R6, R7)</text>
+
+            <!-- Stage 1 -->
+            <rect x="10" y="45" width="120" height="90" rx="10" class="stage-box" />
+            <text x="70" y="70" text-anchor="middle" class="stage-title">TX DATA</text>
+            <text id="svgTx" x="70" y="102" text-anchor="middle" class="stage-mono">1011</text>
+            <text x="70" y="122" text-anchor="middle" class="svg-sub">D1 D2 D3 D4</text>
+
+            <!-- Stage 2 -->
+            <rect x="175" y="45" width="140" height="90" rx="10" class="stage-box" />
+            <text x="245" y="70" text-anchor="middle" class="stage-title">SECDED ENCODER</text>
+            <text id="svgEnc" x="245" y="102" text-anchor="middle" class="stage-mono">01100110</text>
+            <text x="245" y="122" text-anchor="middle" class="svg-sub">P1 P2 D1 P3 D2 D3 D4 P0</text>
+
+            <!-- Stage 3 -->
+            <rect id="boxChannel" x="360" y="45" width="140" height="90" rx="10" class="stage-box" />
+            <text x="430" y="70" text-anchor="middle" class="stage-title">NOISY CHANNEL</text>
+            <text id="svgRx" x="430" y="102" text-anchor="middle" class="stage-mono">01100110</text>
+            <text id="svgErrLabel" x="430" y="122" text-anchor="middle" class="svg-sub">E = 00000000</text>
+
+            <!-- Stage 4 -->
+            <rect x="545" y="45" width="140" height="90" rx="10" class="stage-box" />
+            <text x="615" y="70" text-anchor="middle" class="stage-title">SYNDROME &amp; Q</text>
+            <text id="svgSyn" x="615" y="100" text-anchor="middle" class="stage-mono">S=000  Q=0</text>
+            <text id="svgSynPos" x="615" y="122" text-anchor="middle" class="svg-sub">Pos = 0</text>
+
+            <!-- Stage 5 -->
+            <rect id="boxClass" x="730" y="45" width="140" height="90" rx="10" class="stage-box" />
+            <text x="800" y="70" text-anchor="middle" class="stage-title">CLASSIFIER + GATE</text>
+            <text id="svgClass" x="800" y="100" text-anchor="middle" class="stage-mono-sm">NO_ERR</text>
+            <text id="svgGate" x="800" y="122" text-anchor="middle" class="svg-sub">Corrector: OFF</text>
+
+            <!-- Stage 6 -->
+            <rect id="boxOut" x="910" y="45" width="120" height="90" rx="10" class="stage-box" />
+            <text x="970" y="70" text-anchor="middle" class="stage-title">RX OUTPUT</text>
+            <text id="svgOut" x="970" y="102" text-anchor="middle" class="stage-mono">1011</text>
+            <text id="svgSafe" x="970" y="122" text-anchor="middle" class="svg-sub">SAFE_VALID = 1</text>
+          </svg>
+        </div>
+
+        <!-- Side-by-Side Comparison Cards -->
+        <div class="compare-grid">
+          <!-- Hamming (7,4) -->
+          <div class="cmp-card" id="hammingCard">
+            <div class="cmp-header">
+              <div>
+                <span class="cmp-tag">Baseline</span>
+                <h3>Conventional Hamming (7,4)</h3>
+              </div>
+              <span class="status-pill" id="hStatusPill">NO_ERROR</span>
+            </div>
+            <div class="cmp-stats">
+              <div><span>Codeword (7b)</span><code id="hCw">0110011</code></div>
+              <div><span>Received (7b)</span><code id="hRx">0110011</code></div>
+              <div><span>Syndrome (S3S2S1)</span><code id="hSyn">000 (0)</code></div>
+              <div><span>Corrected Output</span><code id="hOut" class="big-code">1011</code></div>
+            </div>
+            <div class="verdict-box" id="hVerdict">
+              Exact match with transmitted data.
+            </div>
+          </div>
+
+          <!-- SECDED (8,4) -->
+          <div class="cmp-card cmp-secded" id="secdedCard">
+            <div class="cmp-header">
+              <div>
+                <span class="cmp-tag tag-cyan">Proposed · SECDED-X</span>
+                <h3>Extended Hamming (8,4)</h3>
+              </div>
+              <span class="status-pill" id="sStatusPill">NO_ERROR</span>
+            </div>
+            <div class="cmp-stats">
+              <div><span>Codeword (8b)</span><code id="sCw">01100110</code></div>
+              <div><span>Received (8b)</span><code id="sRx">01100110</code></div>
+              <div><span>Syndrome / Q</span><code id="sSyn">000 (0) / Q=0</code></div>
+              <div><span>Recovered Output</span><code id="sOut" class="big-code">1011</code></div>
+            </div>
+
+            <div class="led-strip">
+              <div class="led-item" id="ledNoErr"><span class="led-bulb"></span>NO_ERR</div>
+              <div class="led-item" id="ledSingle"><span class="led-bulb"></span>SINGLE_ERR</div>
+              <div class="led-item" id="ledParity"><span class="led-bulb"></span>PARITY_ERR</div>
+              <div class="led-item" id="ledDouble"><span class="led-bulb"></span>DOUBLE_ERR</div>
+              <div class="led-item" id="ledSafe"><span class="led-bulb"></span>SAFE_VALID</div>
+            </div>
+
+            <div class="verdict-box" id="sVerdict">
+              Zero syndrome and even overall parity — safe to accept directly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENCHMARKS -->
+    <section id="benchmarks" class="section">
+      <div class="section-head">
+        <h2>Exhaustive Verification Suite (1,952 Cases)</h2>
+        <p>Run the exact gate-level simulation across all 16 messages and all 0-, 1-, 2-, and 3-bit error combinations directly in your browser.</p>
+      </div>
+
+      <div class="bench-controls">
+        <button id="btnRunBench" class="btn btn-primary">Run All 1,952 Tests Live</button>
+        <span id="benchStatus" class="bench-status">Ready (pre-verified against .circ netlists)</span>
+      </div>
+
+      <div class="chart-grid">
+        <div class="panel">
+          <h3>Double-Bit Error Reliability Comparison</h3>
+          <p class="panel-sub">Percent of 2-bit fault patterns handled safely (SECDED: 448 cases, Hamming: 336 cases)</p>
+          <div id="chartReliability" class="svg-chart-box"></div>
+        </div>
+        <div class="panel">
+          <h3>SECDED (8,4) 3-Bit Error Limitation Breakdown</h3>
+          <p class="panel-sub">896 triple-bit cases (16 × C(8,3)) — honest theoretical limit of d<sub>min</sub> = 4</p>
+          <div id="chartTriple" class="svg-chart-box"></div>
+        </div>
+      </div>
+
+      <div class="panel explorer-panel">
+        <div class="explorer-head">
+          <h3>Interactive Test Vector Explorer (SECDED 1,488 Cases)</h3>
+          <div class="explorer-filters">
+            <select id="filterErrCount" aria-label="Filter by error count">
+              <option value="all">All Error Counts (0–3)</option>
+              <option value="0">0-Bit (16 cases)</option>
+              <option value="1">1-Bit (128 cases)</option>
+              <option value="2" selected>2-Bit (448 cases)</option>
+              <option value="3">3-Bit Limit (896 cases)</option>
+            </select>
+            <input id="filterQuery" type="text" placeholder="Filter nibble (e.g. 1011) or pos (e.g. 3,5)..." />
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Data In</th>
+                <th>Codeword</th>
+                <th>Errors</th>
+                <th>Pos</th>
+                <th>Received</th>
+                <th>S / Q</th>
+                <th>Status</th>
+                <th>Out</th>
+                <th>Match?</th>
+              </tr>
+            </thead>
+            <tbody id="explorerBody"></tbody>
+          </table>
+        </div>
+        <div id="explorerNote" class="explorer-note"></div>
+      </div>
+    </section>
+
+    <!-- HARDWARE OVERHEAD -->
+    <section id="hardware" class="section">
+      <div class="section-head">
+        <h2>Actual Gate Count &amp; Hardware Overhead</h2>
+        <p>Parsed directly from the generated Logisim Evolution <code>.circ</code> XML netlists via <code>simulation/analyze_gates.py</code>.</p>
+      </div>
+      <div class="chart-grid">
+        <div class="panel">
+          <h3>Gate Breakdown: Hamming (7,4) vs SECDED (8,4)</h3>
+          <div id="chartGates" class="svg-chart-box"></div>
+        </div>
+        <div class="panel">
+          <h3>Structural Comparison Table</h3>
+          <table class="data-table compact">
+            <thead>
+              <tr><th>Metric</th><th>Hamming (7,4)</th><th>SECDED (8,4)</th><th>Delta</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>XOR Gates</td><td>17</td><td>31</td><td class="amber">+14</td></tr>
+              <tr><td>AND Gates</td><td>4</td><td>8</td><td class="amber">+4</td></tr>
+              <tr><td>OR Gates</td><td>1</td><td>1</td><td>0</td></tr>
+              <tr><td>NOT Gates</td><td>3</td><td>6</td><td class="amber">+3</td></tr>
+              <tr><td><strong>Total Logic Gates</strong></td><td><strong>25</strong></td><td><strong>46</strong></td><td class="amber"><strong>+21 (+84.0%)</strong></td></tr>
+              <tr><td>Total Gate Inputs</td><td>61</td><td>104</td><td class="amber">+43 (+70.5%)</td></tr>
+              <tr><td>2-Input Eq. Gates</td><td>39</td><td>64</td><td class="amber">+25 (+64.1%)</td></tr>
+              <tr><td>Max Logic Levels</td><td>7</td><td>9</td><td class="amber">+2 levels</td></tr>
+              <tr><td>Min Hamming Dist.</td><td>3</td><td>4</td><td class="emerald">+1</td></tr>
+              <tr><td>Code Rate (k/n)</td><td>0.5714</td><td>0.5000</td><td>−0.0714</td></tr>
+            </tbody>
+          </table>
+          <div class="opt-callout">
+            <strong>Algebraic Encoder Optimization:</strong> Expanding <code>P0 = P1 ⊕ P2 ⊕ D1 ⊕ P3 ⊕ D2 ⊕ D3 ⊕ D4</code> cancels <code>D4</code>, simplifying to
+            <code>P0 = D1 ⊕ D2 ⊕ D3</code> — saving <strong>4 XOR gates</strong> and 1 logic level with identical output for all 16 messages.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUATIONS & TRUTH TABLE -->
+    <section id="equations" class="section">
+      <div class="section-head">
+        <h2>Boolean Design &amp; Live Classification Table</h2>
+        <p>The active classification row highlights automatically based on the simulator above.</p>
+      </div>
+      <div class="chart-grid">
+        <div class="panel">
+          <h3>SECDED Error Classification Table</h3>
+          <table class="data-table compact" id="truthTable">
+            <thead>
+              <tr><th>Syndrome (S)</th><th>Parity (Q)</th><th>Condition</th><th>Action</th></tr>
+            </thead>
+            <tbody>
+              <tr data-cond="NO_ERROR"><td><code>000</code></td><td><code>0</code></td><td>No error</td><td class="emerald">Accept directly</td></tr>
+              <tr data-cond="SINGLE_ERR_CORRECTED"><td><code>≠ 000</code></td><td><code>1</code></td><td>1-bit error (pos 1–7)</td><td class="amber">Correct bit S</td></tr>
+              <tr data-cond="PARITY_BIT_ERR"><td><code>000</code></td><td><code>1</code></td><td>1-bit error in P0 (pos 8)</td><td class="cyan">Data intact · Accept</td></tr>
+              <tr data-cond="DOUBLE_ERR_DETECTED"><td><code>≠ 000</code></td><td><code>0</code></td><td>2-bit error detected</td><td class="rose">Block &amp; Reject</td></tr>
+            </tbody>
+          </table>
+          <div class="limit-callout">
+            <strong>Honest Limitation (3-Bit Errors):</strong> Because SECDED (8,4) has minimum Hamming distance <code>d<sub>min</sub> = 4</code>,
+            it guarantees correction of 1-bit errors and detection of 2-bit errors. Any 3-bit fault produces odd parity (<code>Q = 1</code>) and
+            is therefore misclassified as a single-bit error (784/896 as <code>SINGLE_ERR</code>, 112/896 as <code>PARITY_ERR</code>).
+          </div>
+        </div>
+        <div class="panel mono-panel">
+          <h3>Gate-Level Equations</h3>
+          <div class="eq-block">
+            <div class="eq-title">1. Codeword Layout (1-indexed)</div>
+            <code>[1:P1, 2:P2, 3:D1, 4:P3, 5:D2, 6:D3, 7:D4, 8:P0]</code>
+          </div>
+          <div class="eq-block">
+            <div class="eq-title">2. Encoder (Even Parity)</div>
+            <code>P1 = D1 ⊕ D2 ⊕ D4</code><br/>
+            <code>P2 = D1 ⊕ D3 ⊕ D4</code><br/>
+            <code>P3 = D2 ⊕ D3 ⊕ D4</code><br/>
+            <code>P0 = P1 ⊕ P2 ⊕ D1 ⊕ P3 ⊕ D2 ⊕ D3 ⊕ D4 = D1 ⊕ D2 ⊕ D3</code>
+          </div>
+          <div class="eq-block">
+            <div class="eq-title">3. Receiver Syndrome &amp; Overall Parity</div>
+            <code>S1 = R1 ⊕ R3 ⊕ R5 ⊕ R7</code><br/>
+            <code>S2 = R2 ⊕ R3 ⊕ R6 ⊕ R7</code><br/>
+            <code>S3 = R4 ⊕ R5 ⊕ R6 ⊕ R7</code><br/>
+            <code>Q  = R1 ⊕ R2 ⊕ R3 ⊕ R4 ⊕ R5 ⊕ R6 ⊕ R7 ⊕ R8</code>
+          </div>
+          <div class="eq-block">
+            <div class="eq-title">4. Classifier &amp; Gated Corrector</div>
+            <code>S_NZ = S1 | S2 | S3</code><br/>
+            <code>SINGLE_ERR = S_NZ &amp; Q   |   DOUBLE_ERR = S_NZ &amp; ~Q</code><br/>
+            <code>FLIP_3 = SINGLE_ERR &amp; ~S3 &amp; S2 &amp; S1  (pos 3 → D1)</code><br/>
+            <code>SAFE_VALID = ~DOUBLE_ERR</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section id="downloads" class="section">
+      <div class="section-head">
+        <h2>Logisim Evolution Circuits &amp; Data Artifacts</h2>
+        <p>Every <code>.circ</code> file is netlist-verified with zero floating wires and explicit <code>xor="odd"</code> parity attributes.</p>
+      </div>
+      <div class="dl-grid">
+        <a class="dl-card" href="downloads/SECDED_8_4_Full.circ" download>
+          <span class="dl-badge cyan">.CIRC</span>
+          <h3>SECDED_8_4_Full.circ</h3>
+          <p>6 circuits (main + 5 standalone subcircuits). 46 gates, 5 status LEDs, 1,488/1,488 netlist tests passed.</p>
+        </a>
+        <a class="dl-card" href="downloads/Hamming_7_4_Baseline.circ" download>
+          <span class="dl-badge amber">.CIRC</span>
+          <h3>Hamming_7_4_Baseline.circ</h3>
+          <p>3 circuits baseline. 25 gates, ungated SEC corrector, 464/464 netlist tests passed.</p>
+        </a>
+        <a class="dl-card" href="downloads/SECDED_vs_Hamming_Compare.circ" download>
+          <span class="dl-badge emerald">.CIRC</span>
+          <h3>SECDED_vs_Hamming_Compare.circ</h3>
+          <p>Live dual-path circuit feeding identical inputs &amp; faults into both designs side-by-side.</p>
+        </a>
+        <a class="dl-card" href="downloads/secded_test_vector.txt" download>
+          <span class="dl-badge">.TXT</span>
+          <h3>secded_test_vector.txt</h3>
+          <p>592-vector Logisim Evolution Test Vector file (<code>Simulate → Test Vector</code>).</p>
+        </a>
+        <a class="dl-card" href="downloads/exhaustive_secded_592.csv" download>
+          <span class="dl-badge">.CSV</span>
+          <h3>exhaustive_secded_592.csv</h3>
+          <p>Complete experimental dataset for 0-, 1-, and 2-bit SECDED verification cases.</p>
+        </a>
+        <a class="dl-card" href="downloads/triple_bit_limitation_896.csv" download>
+          <span class="dl-badge rose">.CSV</span>
+          <h3>triple_bit_limitation_896.csv</h3>
+          <p>Exhaustive 896-case dataset documenting the 3-bit aliasing limitation.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SECDED-X</strong> · ADLD &amp; Computer Organization PBL Research Project · Built with Logisim Evolution &amp; Pure Web Standards
+      </div>
+      <div class="footer-refs">
+        References:
+        <a href="https://github.com/chenavin/hamming-code" target="_blank" rel="noopener">chenavin/hamming-code</a> ·
+        <a href="https://hackaday.io/project/17947-hamming-code-error-detection-electronic-circuit" target="_blank" rel="noopener">Hackaday Hamming Circuit</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

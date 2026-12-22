@@ -1,0 +1,60 @@
+{
+  "hamming_7_4": {
+    "file": "Hamming_7_4_Baseline.circ",
+    "counts": {
+      "NOT Gate": 3,
+      "AND Gate": 4,
+      "OR Gate": 1,
+      "XOR Gate": 17
+    },
+    "total_gates": 25,
+    "total_gate_inputs": 61,
+    "equiv_2in_gates": 39,
+    "pins_in": 11,
+    "pins_out": 8,
+    "leds": 1
+  },
+  "secded_8_4": {
+    "file": "SECDED_8_4_Full.circ",
+    "counts": {
+      "NOT Gate": 6,
+      "AND Gate": 8,
+      "OR Gate": 1,
+      "XOR Gate": 31
+    },
+    "total_gates": 46,
+    "total_gate_inputs": 104,
+    "equiv_2in_gates": 64,
+    "pins_in": 12,
+    "pins_out": 13,
+    "leds": 5
+  },
+  "compare_circuit": {
+    "file": "SECDED_vs_Hamming_Compare.circ",
+    "counts": {
+      "NOT Gate": 9,
+      "AND Gate": 12,
+      "OR Gate": 2,
+      "XOR Gate": 48
+    },
+    "total_gates": 71,
+    "total_gate_inputs": 165,
+    "equiv_2in_gates": 103,
+    "pins_in": 12,
+    "pins_out": 8,
+    "leds": 6
+  },
+  "overhead": {
+    "delta_gates": 21,
+    "pct_gates": 84.0,
+    "delta_equiv_2in": 25,
+    "pct_equiv_2in": 64.1,
+    "delta_gate_inputs": 43,
+    "pct_gate_inputs": 70.5
+  },
+  "logic_depth_note": {
+    "hamming_7_4_levels": 7,
+    "secded_8_4_levels": 9,
+    "note": "Exact combinational stage count measured from D1..D4 input to D1_OUT..D4_OUT in the balanced 2-input XOR tree implementation (Encoder -> Channel -> Syndrome/Q -> Classifier -> Corrector)."
+  }
+}
