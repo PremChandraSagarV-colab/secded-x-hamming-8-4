@@ -1,0 +1,4 @@
+burst_length,hamming_cases,hamming_silent_fail,hamming_silent_pct,secded_cases,secded_detected_arq,secded_detected_pct,secded_silent_fail,secded_silent_pct
+2,96,96,100.0,112,112,100.0,0,0.0
+3,80,80,100.0,96,0,0.0,96,100.0
+4,64,64,100.0,80,48,60.0,32,40.0

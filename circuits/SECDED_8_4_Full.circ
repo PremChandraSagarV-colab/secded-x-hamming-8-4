@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <project source="3.8.0" version="1.0">
-  This file is intended to be loaded by Logisim-evolution v3.8.0(https://github.com/logisim-evolution/).
+  This file is intended to be loaded by Logisim-evolution v3.8.0+(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
     <tool name="Pin">
@@ -49,7 +49,7 @@
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="8" loc="(580,40)" name="Text">
       <a name="font" val="SansSerif bold 18"/>
-      <a name="text" val="SECDED-X: Extended Hamming (8,4) Self-Correcting Communication System"/>
+      <a name="text" val="SECDED-X Textbook: Extended Hamming (8,4) System"/>
     </comp>
     <comp lib="8" loc="(580,62)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
@@ -210,7 +210,7 @@
     </comp>
     <comp lib="8" loc="(540,100)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity P0 (Even)"/>
+      <a name="text" val="Overall Parity P0 (Textbook 7-bit XOR Tree)"/>
     </comp>
     <comp lib="0" loc="(580,130)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -487,7 +487,7 @@
     </comp>
     <comp lib="8" loc="(570,640)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity Check (Q)"/>
+      <a name="text" val="Overall Parity Check Q (Textbook 8-bit Tree)"/>
     </comp>
     <comp lib="0" loc="(620,670)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -1322,7 +1322,7 @@
     </comp>
     <comp lib="8" loc="(520,70)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity P0 (Even)"/>
+      <a name="text" val="Overall Parity P0 (Textbook 7-bit XOR Tree)"/>
     </comp>
     <comp lib="0" loc="(560,100)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -1985,7 +1985,7 @@
     </comp>
     <comp lib="8" loc="(270,390)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity Check (Q)"/>
+      <a name="text" val="Overall Parity Check Q (Textbook 8-bit Tree)"/>
     </comp>
     <comp lib="0" loc="(320,420)" name="Tunnel">
       <a name="facing" val="east"/>

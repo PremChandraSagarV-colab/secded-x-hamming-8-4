@@ -1,0 +1,19 @@
+Logisim Evolution v5.1.0 Headless CLI Verification Log
+Runtime: Eclipse Temurin OpenJDK 21.0.13.1+2 (Windows x64)
+Simulator: logisim-evolution-5.1.0-all.jar
+
+1. circuits/Hamming_7_4_Baseline.circ  (tests/hamming_test_vector.txt)
+   Result: Passed: 464, Failed: 0  (EXIT=0)
+
+2. circuits/SECDED_8_4_Full.circ  (tests/secded_test_vector.txt)
+   Result: Passed: 592, Failed: 0  (EXIT=0)
+
+3. circuits/SECDED_8_4_Optimized.circ  (tests/secded_test_vector.txt)
+   Result: Passed: 592, Failed: 0  (EXIT=0)
+
+Total real Logisim Evolution v5.1.0 test vectors passed: 1,648 / 1,648 (0 failures).
+Additional Python XML netlist verification (including all 896 3-bit cases and dual-path compare circuit):
+  - Hamming_7_4_Baseline.circ:      464 / 464 passed (0 floating nets)
+  - SECDED_8_4_Full.circ:           1,488 / 1,488 passed (0 floating nets)
+  - SECDED_8_4_Optimized.circ:      1,488 / 1,488 passed (0 floating nets)
+  - SECDED_vs_Hamming_Compare.circ: 592 / 592 passed (0 floating nets)

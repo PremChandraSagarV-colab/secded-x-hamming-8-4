@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <project source="3.8.0" version="1.0">
-  This file is intended to be loaded by Logisim-evolution v3.8.0(https://github.com/logisim-evolution/).
+  This file is intended to be loaded by Logisim-evolution v3.8.0+(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
     <tool name="Pin">
@@ -617,7 +617,7 @@
     </comp>
     <comp lib="8" loc="(300,625)" name="Text">
       <a name="font" val="SansSerif bold 15"/>
-      <a name="text" val="=== BOTTOM: Extended SECDED (8,4) ==="/>
+      <a name="text" val="=== BOTTOM: Extended SECDED (8,4) Optimized ==="/>
     </comp>
     <comp lib="0" loc="(140,710)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -705,51 +705,23 @@
     </comp>
     <comp lib="8" loc="(300,640)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Hamming (7,4) Encoder [X_]"/>
-    </comp>
-    <comp lib="0" loc="(340,670)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D1"/>
+      <a name="text" val="Optimized Factored Encoder (6 XOR2 vs 12!)"/>
     </comp>
     <comp lib="0" loc="(340,690)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_D2"/>
-    </comp>
-    <comp lib="0" loc="(340,710)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D4"/>
-    </comp>
-    <comp lib="1" loc="(420,690)" name="XOR Gate">
-      <a name="inputs" val="3"/>
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(440,690)" name="Tunnel">
-      <a name="label" val="X_P1"/>
-    </comp>
-    <comp lib="0" loc="(340,740)" name="Tunnel">
-      <a name="facing" val="east"/>
       <a name="label" val="X_D1"/>
     </comp>
-    <comp lib="0" loc="(340,760)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D3"/>
-    </comp>
-    <comp lib="0" loc="(340,780)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D4"/>
-    </comp>
-    <comp lib="1" loc="(420,760)" name="XOR Gate">
-      <a name="inputs" val="3"/>
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(440,760)" name="Tunnel">
-      <a name="label" val="X_P2"/>
-    </comp>
-    <comp lib="0" loc="(340,810)" name="Tunnel">
+    <comp lib="0" loc="(340,730)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D2"/>
     </comp>
-    <comp lib="0" loc="(340,830)" name="Tunnel">
+    <comp lib="1" loc="(420,710)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(440,710)" name="Tunnel">
+      <a name="label" val="X_D12"/>
+    </comp>
+    <comp lib="0" loc="(340,810)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D3"/>
     </comp>
@@ -758,746 +730,674 @@
       <a name="label" val="X_D4"/>
     </comp>
     <comp lib="1" loc="(420,830)" name="XOR Gate">
-      <a name="inputs" val="3"/>
       <a name="xor" val="odd"/>
     </comp>
     <comp lib="0" loc="(440,830)" name="Tunnel">
-      <a name="label" val="X_P3"/>
+      <a name="label" val="X_D34"/>
     </comp>
-    <comp lib="8" loc="(300,880)" name="Text">
-      <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity P0 (Even)"/>
-    </comp>
-    <comp lib="0" loc="(340,910)" name="Tunnel">
+    <comp lib="0" loc="(520,660)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_P1"/>
+      <a name="label" val="X_D12"/>
     </comp>
-    <comp lib="0" loc="(340,950)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_P2"/>
-    </comp>
-    <comp lib="1" loc="(420,930)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(440,930)" name="Tunnel">
-      <a name="label" val="X_XP12"/>
-    </comp>
-    <comp lib="0" loc="(340,980)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D1"/>
-    </comp>
-    <comp lib="0" loc="(340,1020)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_P3"/>
-    </comp>
-    <comp lib="1" loc="(420,1000)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(440,1000)" name="Tunnel">
-      <a name="label" val="X_XD1P3"/>
-    </comp>
-    <comp lib="0" loc="(340,1050)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D2"/>
-    </comp>
-    <comp lib="0" loc="(340,1090)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_D3"/>
-    </comp>
-    <comp lib="1" loc="(420,1070)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(440,1070)" name="Tunnel">
-      <a name="label" val="X_XD23"/>
-    </comp>
-    <comp lib="0" loc="(500,945)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_XP12"/>
-    </comp>
-    <comp lib="0" loc="(500,985)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_XD1P3"/>
-    </comp>
-    <comp lib="1" loc="(580,965)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(600,965)" name="Tunnel">
-      <a name="label" val="X_XA"/>
-    </comp>
-    <comp lib="0" loc="(500,1030)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_XD23"/>
-    </comp>
-    <comp lib="0" loc="(500,1070)" name="Tunnel">
+    <comp lib="0" loc="(520,700)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D4"/>
     </comp>
-    <comp lib="1" loc="(580,1050)" name="XOR Gate">
+    <comp lib="1" loc="(600,680)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(600,1050)" name="Tunnel">
-      <a name="label" val="X_XB"/>
+    <comp lib="0" loc="(620,680)" name="Tunnel">
+      <a name="label" val="X_P1"/>
     </comp>
-    <comp lib="0" loc="(650,985)" name="Tunnel">
+    <comp lib="0" loc="(520,730)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_XA"/>
+      <a name="label" val="X_D1"/>
     </comp>
-    <comp lib="0" loc="(650,1025)" name="Tunnel">
+    <comp lib="0" loc="(520,770)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_XB"/>
+      <a name="label" val="X_D34"/>
     </comp>
-    <comp lib="1" loc="(730,1005)" name="XOR Gate">
+    <comp lib="1" loc="(600,750)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(750,1005)" name="Tunnel">
+    <comp lib="0" loc="(620,750)" name="Tunnel">
+      <a name="label" val="X_P2"/>
+    </comp>
+    <comp lib="0" loc="(520,800)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_D2"/>
+    </comp>
+    <comp lib="0" loc="(520,840)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_D34"/>
+    </comp>
+    <comp lib="1" loc="(600,820)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(620,820)" name="Tunnel">
+      <a name="label" val="X_P3"/>
+    </comp>
+    <comp lib="0" loc="(520,870)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_D12"/>
+    </comp>
+    <comp lib="0" loc="(520,910)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_D3"/>
+    </comp>
+    <comp lib="1" loc="(600,890)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(620,890)" name="Tunnel">
       <a name="label" val="X_P0"/>
     </comp>
-    <comp lib="8" loc="(790,640)" name="Text">
+    <comp lib="8" loc="(730,640)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
       <a name="text" val="8-Bit Fault Injection Channel"/>
     </comp>
-    <comp lib="0" loc="(840,670)" name="Tunnel">
+    <comp lib="0" loc="(780,670)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_P1"/>
     </comp>
-    <comp lib="0" loc="(840,710)" name="Tunnel">
+    <comp lib="0" loc="(780,710)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E1"/>
     </comp>
-    <comp lib="1" loc="(920,690)" name="XOR Gate">
+    <comp lib="1" loc="(860,690)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,690)" name="Tunnel">
+    <comp lib="0" loc="(880,690)" name="Tunnel">
       <a name="label" val="X_R1"/>
     </comp>
-    <comp lib="0" loc="(840,735)" name="Tunnel">
+    <comp lib="0" loc="(780,735)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_P2"/>
     </comp>
-    <comp lib="0" loc="(840,775)" name="Tunnel">
+    <comp lib="0" loc="(780,775)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E2"/>
     </comp>
-    <comp lib="1" loc="(920,755)" name="XOR Gate">
+    <comp lib="1" loc="(860,755)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,755)" name="Tunnel">
+    <comp lib="0" loc="(880,755)" name="Tunnel">
       <a name="label" val="X_R2"/>
     </comp>
-    <comp lib="0" loc="(840,800)" name="Tunnel">
+    <comp lib="0" loc="(780,800)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D1"/>
     </comp>
-    <comp lib="0" loc="(840,840)" name="Tunnel">
+    <comp lib="0" loc="(780,840)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E3"/>
     </comp>
-    <comp lib="1" loc="(920,820)" name="XOR Gate">
+    <comp lib="1" loc="(860,820)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,820)" name="Tunnel">
+    <comp lib="0" loc="(880,820)" name="Tunnel">
       <a name="label" val="X_R3"/>
     </comp>
-    <comp lib="0" loc="(840,865)" name="Tunnel">
+    <comp lib="0" loc="(780,865)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_P3"/>
     </comp>
-    <comp lib="0" loc="(840,905)" name="Tunnel">
+    <comp lib="0" loc="(780,905)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E4"/>
     </comp>
-    <comp lib="1" loc="(920,885)" name="XOR Gate">
+    <comp lib="1" loc="(860,885)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,885)" name="Tunnel">
+    <comp lib="0" loc="(880,885)" name="Tunnel">
       <a name="label" val="X_R4"/>
     </comp>
-    <comp lib="0" loc="(840,930)" name="Tunnel">
+    <comp lib="0" loc="(780,930)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D2"/>
     </comp>
-    <comp lib="0" loc="(840,970)" name="Tunnel">
+    <comp lib="0" loc="(780,970)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E5"/>
     </comp>
-    <comp lib="1" loc="(920,950)" name="XOR Gate">
+    <comp lib="1" loc="(860,950)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,950)" name="Tunnel">
+    <comp lib="0" loc="(880,950)" name="Tunnel">
       <a name="label" val="X_R5"/>
     </comp>
-    <comp lib="0" loc="(840,995)" name="Tunnel">
+    <comp lib="0" loc="(780,995)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D3"/>
     </comp>
-    <comp lib="0" loc="(840,1035)" name="Tunnel">
+    <comp lib="0" loc="(780,1035)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E6"/>
     </comp>
-    <comp lib="1" loc="(920,1015)" name="XOR Gate">
+    <comp lib="1" loc="(860,1015)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,1015)" name="Tunnel">
+    <comp lib="0" loc="(880,1015)" name="Tunnel">
       <a name="label" val="X_R6"/>
     </comp>
-    <comp lib="0" loc="(840,1060)" name="Tunnel">
+    <comp lib="0" loc="(780,1060)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D4"/>
     </comp>
-    <comp lib="0" loc="(840,1100)" name="Tunnel">
+    <comp lib="0" loc="(780,1100)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E7"/>
     </comp>
-    <comp lib="1" loc="(920,1080)" name="XOR Gate">
+    <comp lib="1" loc="(860,1080)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,1080)" name="Tunnel">
+    <comp lib="0" loc="(880,1080)" name="Tunnel">
       <a name="label" val="X_R7"/>
     </comp>
-    <comp lib="0" loc="(840,1125)" name="Tunnel">
+    <comp lib="0" loc="(780,1125)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_P0"/>
     </comp>
-    <comp lib="0" loc="(840,1165)" name="Tunnel">
+    <comp lib="0" loc="(780,1165)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_E8"/>
     </comp>
-    <comp lib="1" loc="(920,1145)" name="XOR Gate">
+    <comp lib="1" loc="(860,1145)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(940,1145)" name="Tunnel">
+    <comp lib="0" loc="(880,1145)" name="Tunnel">
       <a name="label" val="X_R8"/>
     </comp>
-    <comp lib="8" loc="(1070,640)" name="Text">
+    <comp lib="8" loc="(990,640)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Syndrome Generator (S1, S2, S3)"/>
+      <a name="text" val="Factored Syndrome + S1-Reusing Parity Q (12 XOR2 vs 16!)"/>
     </comp>
-    <comp lib="0" loc="(1120,675)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R1"/>
-    </comp>
-    <comp lib="0" loc="(1120,685)" name="Tunnel">
+    <comp lib="0" loc="(1040,670)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R3"/>
     </comp>
-    <comp lib="0" loc="(1120,705)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R5"/>
-    </comp>
-    <comp lib="0" loc="(1120,715)" name="Tunnel">
+    <comp lib="0" loc="(1040,710)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R7"/>
     </comp>
-    <comp lib="1" loc="(1200,695)" name="XOR Gate">
-      <a name="inputs" val="4"/>
+    <comp lib="1" loc="(1120,690)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1220,695)" name="Tunnel">
+    <comp lib="0" loc="(1140,690)" name="Tunnel">
+      <a name="label" val="X_R37"/>
+    </comp>
+    <comp lib="0" loc="(1040,740)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R5"/>
+    </comp>
+    <comp lib="0" loc="(1040,780)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R6"/>
+    </comp>
+    <comp lib="1" loc="(1120,760)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(1140,760)" name="Tunnel">
+      <a name="label" val="X_R56"/>
+    </comp>
+    <comp lib="0" loc="(1040,815)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R2"/>
+    </comp>
+    <comp lib="0" loc="(1040,855)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R4"/>
+    </comp>
+    <comp lib="1" loc="(1120,835)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(1140,835)" name="Tunnel">
+      <a name="label" val="X_R24"/>
+    </comp>
+    <comp lib="0" loc="(1040,885)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R6"/>
+    </comp>
+    <comp lib="0" loc="(1040,925)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R8"/>
+    </comp>
+    <comp lib="1" loc="(1120,905)" name="XOR Gate">
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(1140,905)" name="Tunnel">
+      <a name="label" val="X_R68"/>
+    </comp>
+    <comp lib="0" loc="(1220,670)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R1"/>
+    </comp>
+    <comp lib="0" loc="(1220,690)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R5"/>
+    </comp>
+    <comp lib="0" loc="(1220,710)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R37"/>
+    </comp>
+    <comp lib="1" loc="(1300,690)" name="XOR Gate">
+      <a name="inputs" val="3"/>
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(1320,690)" name="Tunnel">
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="0" loc="(1120,765)" name="Tunnel">
+    <comp lib="0" loc="(1220,745)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R2"/>
     </comp>
-    <comp lib="0" loc="(1120,775)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R3"/>
-    </comp>
-    <comp lib="0" loc="(1120,795)" name="Tunnel">
+    <comp lib="0" loc="(1220,765)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R6"/>
-    </comp>
-    <comp lib="0" loc="(1120,805)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R7"/>
-    </comp>
-    <comp lib="1" loc="(1200,785)" name="XOR Gate">
-      <a name="inputs" val="4"/>
-      <a name="xor" val="odd"/>
     </comp>
     <comp lib="0" loc="(1220,785)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R37"/>
+    </comp>
+    <comp lib="1" loc="(1300,765)" name="XOR Gate">
+      <a name="inputs" val="3"/>
+      <a name="xor" val="odd"/>
+    </comp>
+    <comp lib="0" loc="(1320,765)" name="Tunnel">
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="0" loc="(1120,855)" name="Tunnel">
+    <comp lib="0" loc="(1220,820)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R4"/>
     </comp>
-    <comp lib="0" loc="(1120,865)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R5"/>
-    </comp>
-    <comp lib="0" loc="(1120,885)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R6"/>
-    </comp>
-    <comp lib="0" loc="(1120,895)" name="Tunnel">
+    <comp lib="0" loc="(1220,840)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R7"/>
     </comp>
-    <comp lib="1" loc="(1200,875)" name="XOR Gate">
-      <a name="inputs" val="4"/>
+    <comp lib="0" loc="(1220,860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R56"/>
+    </comp>
+    <comp lib="1" loc="(1300,840)" name="XOR Gate">
+      <a name="inputs" val="3"/>
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1220,875)" name="Tunnel">
+    <comp lib="0" loc="(1320,840)" name="Tunnel">
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="8" loc="(1070,930)" name="Text">
-      <a name="font" val="SansSerif bold 14"/>
-      <a name="text" val="Overall Parity Check (Q)"/>
-    </comp>
-    <comp lib="0" loc="(1120,960)" name="Tunnel">
+    <comp lib="0" loc="(1380,745)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_R1"/>
+      <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="0" loc="(1120,1000)" name="Tunnel">
+    <comp lib="0" loc="(1380,765)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="X_R2"/>
+      <a name="label" val="X_R24"/>
     </comp>
-    <comp lib="1" loc="(1200,980)" name="XOR Gate">
+    <comp lib="0" loc="(1380,785)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X_R68"/>
+    </comp>
+    <comp lib="1" loc="(1460,765)" name="XOR Gate">
+      <a name="inputs" val="3"/>
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1220,980)" name="Tunnel">
-      <a name="label" val="X_QR12"/>
-    </comp>
-    <comp lib="0" loc="(1120,1030)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R3"/>
-    </comp>
-    <comp lib="0" loc="(1120,1070)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R4"/>
-    </comp>
-    <comp lib="1" loc="(1200,1050)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1220,1050)" name="Tunnel">
-      <a name="label" val="X_QR34"/>
-    </comp>
-    <comp lib="0" loc="(1120,1100)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R5"/>
-    </comp>
-    <comp lib="0" loc="(1120,1140)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R6"/>
-    </comp>
-    <comp lib="1" loc="(1200,1120)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1220,1120)" name="Tunnel">
-      <a name="label" val="X_QR56"/>
-    </comp>
-    <comp lib="0" loc="(1120,1170)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R7"/>
-    </comp>
-    <comp lib="0" loc="(1120,1210)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_R8"/>
-    </comp>
-    <comp lib="1" loc="(1200,1190)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1220,1190)" name="Tunnel">
-      <a name="label" val="X_QR78"/>
-    </comp>
-    <comp lib="0" loc="(1280,995)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QR12"/>
-    </comp>
-    <comp lib="0" loc="(1280,1035)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QR34"/>
-    </comp>
-    <comp lib="1" loc="(1360,1015)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1380,1015)" name="Tunnel">
-      <a name="label" val="X_QA"/>
-    </comp>
-    <comp lib="0" loc="(1280,1135)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QR56"/>
-    </comp>
-    <comp lib="0" loc="(1280,1175)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QR78"/>
-    </comp>
-    <comp lib="1" loc="(1360,1155)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1380,1155)" name="Tunnel">
-      <a name="label" val="X_QB"/>
-    </comp>
-    <comp lib="0" loc="(1430,1065)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QA"/>
-    </comp>
-    <comp lib="0" loc="(1430,1105)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="X_QB"/>
-    </comp>
-    <comp lib="1" loc="(1510,1085)" name="XOR Gate">
-      <a name="xor" val="odd"/>
-    </comp>
-    <comp lib="0" loc="(1530,1085)" name="Tunnel">
+    <comp lib="0" loc="(1480,765)" name="Tunnel">
       <a name="label" val="X_Q"/>
     </comp>
-    <comp lib="8" loc="(1350,640)" name="Text">
+    <comp lib="8" loc="(990,980)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
       <a name="text" val="SECDED Error Classifier"/>
     </comp>
-    <comp lib="0" loc="(1400,675)" name="Tunnel">
+    <comp lib="0" loc="(1040,1015)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="0" loc="(1400,695)" name="Tunnel">
+    <comp lib="0" loc="(1040,1035)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="0" loc="(1400,715)" name="Tunnel">
+    <comp lib="0" loc="(1040,1055)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="1" loc="(1470,695)" name="OR Gate">
+    <comp lib="1" loc="(1110,1035)" name="OR Gate">
       <a name="inputs" val="3"/>
     </comp>
-    <comp lib="0" loc="(1490,695)" name="Tunnel">
+    <comp lib="0" loc="(1130,1035)" name="Tunnel">
       <a name="label" val="X_S_NZ"/>
     </comp>
-    <comp lib="0" loc="(1400,765)" name="Tunnel">
+    <comp lib="0" loc="(1040,1105)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S_NZ"/>
     </comp>
-    <comp lib="1" loc="(1450,765)" name="NOT Gate"/>
-    <comp lib="0" loc="(1470,765)" name="Tunnel">
+    <comp lib="1" loc="(1090,1105)" name="NOT Gate"/>
+    <comp lib="0" loc="(1110,1105)" name="Tunnel">
       <a name="label" val="X_NS_NZ"/>
     </comp>
-    <comp lib="0" loc="(1400,820)" name="Tunnel">
+    <comp lib="0" loc="(1040,1160)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_Q"/>
     </comp>
-    <comp lib="1" loc="(1450,820)" name="NOT Gate"/>
-    <comp lib="0" loc="(1470,820)" name="Tunnel">
+    <comp lib="1" loc="(1090,1160)" name="NOT Gate"/>
+    <comp lib="0" loc="(1110,1160)" name="Tunnel">
       <a name="label" val="X_NQ"/>
     </comp>
-    <comp lib="0" loc="(1570,670)" name="Tunnel">
+    <comp lib="0" loc="(1210,1010)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NS_NZ"/>
     </comp>
-    <comp lib="0" loc="(1570,710)" name="Tunnel">
+    <comp lib="0" loc="(1210,1050)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NQ"/>
     </comp>
-    <comp lib="1" loc="(1640,690)" name="AND Gate"/>
-    <comp lib="0" loc="(1660,690)" name="Tunnel">
+    <comp lib="1" loc="(1280,1030)" name="AND Gate"/>
+    <comp lib="0" loc="(1300,1030)" name="Tunnel">
       <a name="label" val="X_NO_ERR"/>
     </comp>
-    <comp lib="0" loc="(1570,740)" name="Tunnel">
+    <comp lib="0" loc="(1210,1080)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S_NZ"/>
     </comp>
-    <comp lib="0" loc="(1570,780)" name="Tunnel">
+    <comp lib="0" loc="(1210,1120)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_Q"/>
     </comp>
-    <comp lib="1" loc="(1640,760)" name="AND Gate"/>
-    <comp lib="0" loc="(1660,760)" name="Tunnel">
+    <comp lib="1" loc="(1280,1100)" name="AND Gate"/>
+    <comp lib="0" loc="(1300,1100)" name="Tunnel">
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1570,810)" name="Tunnel">
+    <comp lib="0" loc="(1210,1150)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NS_NZ"/>
     </comp>
-    <comp lib="0" loc="(1570,850)" name="Tunnel">
+    <comp lib="0" loc="(1210,1190)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_Q"/>
     </comp>
-    <comp lib="1" loc="(1640,830)" name="AND Gate"/>
-    <comp lib="0" loc="(1660,830)" name="Tunnel">
+    <comp lib="1" loc="(1280,1170)" name="AND Gate"/>
+    <comp lib="0" loc="(1300,1170)" name="Tunnel">
       <a name="label" val="X_PARITY_ERR"/>
     </comp>
-    <comp lib="0" loc="(1570,880)" name="Tunnel">
+    <comp lib="0" loc="(1210,1220)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S_NZ"/>
     </comp>
-    <comp lib="0" loc="(1570,920)" name="Tunnel">
+    <comp lib="0" loc="(1210,1260)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NQ"/>
     </comp>
-    <comp lib="1" loc="(1640,900)" name="AND Gate"/>
-    <comp lib="0" loc="(1660,900)" name="Tunnel">
+    <comp lib="1" loc="(1280,1240)" name="AND Gate"/>
+    <comp lib="0" loc="(1300,1240)" name="Tunnel">
       <a name="label" val="X_DOUBLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1750,900)" name="Tunnel">
+    <comp lib="0" loc="(1390,1240)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_DOUBLE_ERR"/>
     </comp>
-    <comp lib="1" loc="(1800,900)" name="NOT Gate"/>
-    <comp lib="0" loc="(1820,900)" name="Tunnel">
+    <comp lib="1" loc="(1440,1240)" name="NOT Gate"/>
+    <comp lib="0" loc="(1460,1240)" name="Tunnel">
       <a name="label" val="X_SAFE_VALID"/>
     </comp>
-    <comp lib="8" loc="(1350,950)" name="Text">
+    <comp lib="8" loc="(1530,790)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
       <a name="text" val="SECDED (8,4) Gated Corrector (Blocks Double Errors)"/>
     </comp>
-    <comp lib="0" loc="(1390,990)" name="Tunnel">
+    <comp lib="0" loc="(1570,830)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="1" loc="(1440,990)" name="NOT Gate"/>
-    <comp lib="0" loc="(1460,990)" name="Tunnel">
+    <comp lib="1" loc="(1620,830)" name="NOT Gate"/>
+    <comp lib="0" loc="(1640,830)" name="Tunnel">
       <a name="label" val="X_NS1"/>
     </comp>
-    <comp lib="0" loc="(1390,1040)" name="Tunnel">
+    <comp lib="0" loc="(1570,880)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="1" loc="(1440,1040)" name="NOT Gate"/>
-    <comp lib="0" loc="(1460,1040)" name="Tunnel">
+    <comp lib="1" loc="(1620,880)" name="NOT Gate"/>
+    <comp lib="0" loc="(1640,880)" name="Tunnel">
       <a name="label" val="X_NS2"/>
     </comp>
-    <comp lib="0" loc="(1390,1090)" name="Tunnel">
+    <comp lib="0" loc="(1570,930)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="1" loc="(1440,1090)" name="NOT Gate"/>
-    <comp lib="0" loc="(1460,1090)" name="Tunnel">
+    <comp lib="1" loc="(1620,930)" name="NOT Gate"/>
+    <comp lib="0" loc="(1640,930)" name="Tunnel">
       <a name="label" val="X_NS3"/>
     </comp>
-    <comp lib="0" loc="(1560,980)" name="Tunnel">
+    <comp lib="0" loc="(1740,820)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1560,990)" name="Tunnel">
+    <comp lib="0" loc="(1740,830)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NS3"/>
     </comp>
-    <comp lib="0" loc="(1560,1010)" name="Tunnel">
+    <comp lib="0" loc="(1740,850)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="0" loc="(1560,1020)" name="Tunnel">
+    <comp lib="0" loc="(1740,860)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="1" loc="(1630,1000)" name="AND Gate">
+    <comp lib="1" loc="(1810,840)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="0" loc="(1650,1000)" name="Tunnel">
+    <comp lib="0" loc="(1830,840)" name="Tunnel">
       <a name="label" val="X_FLIP3"/>
     </comp>
-    <comp lib="0" loc="(1560,1050)" name="Tunnel">
+    <comp lib="0" loc="(1740,890)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1560,1060)" name="Tunnel">
+    <comp lib="0" loc="(1740,900)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="0" loc="(1560,1080)" name="Tunnel">
+    <comp lib="0" loc="(1740,920)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NS2"/>
     </comp>
-    <comp lib="0" loc="(1560,1090)" name="Tunnel">
+    <comp lib="0" loc="(1740,930)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="1" loc="(1630,1070)" name="AND Gate">
+    <comp lib="1" loc="(1810,910)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="0" loc="(1650,1070)" name="Tunnel">
+    <comp lib="0" loc="(1830,910)" name="Tunnel">
       <a name="label" val="X_FLIP5"/>
     </comp>
-    <comp lib="0" loc="(1560,1120)" name="Tunnel">
+    <comp lib="0" loc="(1740,960)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1560,1130)" name="Tunnel">
+    <comp lib="0" loc="(1740,970)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="0" loc="(1560,1150)" name="Tunnel">
+    <comp lib="0" loc="(1740,990)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="0" loc="(1560,1160)" name="Tunnel">
+    <comp lib="0" loc="(1740,1000)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NS1"/>
     </comp>
-    <comp lib="1" loc="(1630,1140)" name="AND Gate">
+    <comp lib="1" loc="(1810,980)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="0" loc="(1650,1140)" name="Tunnel">
+    <comp lib="0" loc="(1830,980)" name="Tunnel">
       <a name="label" val="X_FLIP6"/>
     </comp>
-    <comp lib="0" loc="(1560,1190)" name="Tunnel">
+    <comp lib="0" loc="(1740,1030)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="0" loc="(1560,1200)" name="Tunnel">
+    <comp lib="0" loc="(1740,1040)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S3"/>
     </comp>
-    <comp lib="0" loc="(1560,1220)" name="Tunnel">
+    <comp lib="0" loc="(1740,1060)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S2"/>
     </comp>
-    <comp lib="0" loc="(1560,1230)" name="Tunnel">
+    <comp lib="0" loc="(1740,1070)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_S1"/>
     </comp>
-    <comp lib="1" loc="(1630,1210)" name="AND Gate">
+    <comp lib="1" loc="(1810,1050)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="0" loc="(1650,1210)" name="Tunnel">
+    <comp lib="0" loc="(1830,1050)" name="Tunnel">
       <a name="label" val="X_FLIP7"/>
     </comp>
-    <comp lib="0" loc="(1720,980)" name="Tunnel">
+    <comp lib="0" loc="(1900,820)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R3"/>
     </comp>
-    <comp lib="0" loc="(1720,1020)" name="Tunnel">
+    <comp lib="0" loc="(1900,860)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_FLIP3"/>
     </comp>
-    <comp lib="1" loc="(1800,1000)" name="XOR Gate">
+    <comp lib="1" loc="(1980,840)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1820,1000)" name="Tunnel">
+    <comp lib="0" loc="(2000,840)" name="Tunnel">
       <a name="label" val="X_D1_OUT"/>
     </comp>
-    <comp lib="0" loc="(1720,1050)" name="Tunnel">
+    <comp lib="0" loc="(1900,890)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R5"/>
     </comp>
-    <comp lib="0" loc="(1720,1090)" name="Tunnel">
+    <comp lib="0" loc="(1900,930)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_FLIP5"/>
     </comp>
-    <comp lib="1" loc="(1800,1070)" name="XOR Gate">
+    <comp lib="1" loc="(1980,910)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1820,1070)" name="Tunnel">
+    <comp lib="0" loc="(2000,910)" name="Tunnel">
       <a name="label" val="X_D2_OUT"/>
     </comp>
-    <comp lib="0" loc="(1720,1120)" name="Tunnel">
+    <comp lib="0" loc="(1900,960)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R6"/>
     </comp>
-    <comp lib="0" loc="(1720,1160)" name="Tunnel">
+    <comp lib="0" loc="(1900,1000)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_FLIP6"/>
     </comp>
-    <comp lib="1" loc="(1800,1140)" name="XOR Gate">
+    <comp lib="1" loc="(1980,980)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1820,1140)" name="Tunnel">
+    <comp lib="0" loc="(2000,980)" name="Tunnel">
       <a name="label" val="X_D3_OUT"/>
     </comp>
-    <comp lib="0" loc="(1720,1190)" name="Tunnel">
+    <comp lib="0" loc="(1900,1030)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_R7"/>
     </comp>
-    <comp lib="0" loc="(1720,1230)" name="Tunnel">
+    <comp lib="0" loc="(1900,1070)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_FLIP7"/>
     </comp>
-    <comp lib="1" loc="(1800,1210)" name="XOR Gate">
+    <comp lib="1" loc="(1980,1050)" name="XOR Gate">
       <a name="xor" val="odd"/>
     </comp>
-    <comp lib="0" loc="(1820,1210)" name="Tunnel">
+    <comp lib="0" loc="(2000,1050)" name="Tunnel">
       <a name="label" val="X_D4_OUT"/>
     </comp>
-    <comp lib="8" loc="(1920,660)" name="Text">
+    <comp lib="8" loc="(2040,660)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
       <a name="text" val="SECDED (8,4) Out"/>
     </comp>
-    <comp lib="0" loc="(1920,690)" name="Tunnel">
+    <comp lib="0" loc="(2040,690)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D1_OUT"/>
     </comp>
-    <comp lib="0" loc="(1940,690)" name="Pin">
+    <comp lib="0" loc="(2060,690)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
       <a name="label" val="X_D1_OUT"/>
       <a name="output" val="true"/>
     </comp>
-    <comp lib="0" loc="(1920,730)" name="Tunnel">
+    <comp lib="0" loc="(2040,730)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D2_OUT"/>
     </comp>
-    <comp lib="0" loc="(1940,730)" name="Pin">
+    <comp lib="0" loc="(2060,730)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
       <a name="label" val="X_D2_OUT"/>
       <a name="output" val="true"/>
     </comp>
-    <comp lib="0" loc="(1920,770)" name="Tunnel">
+    <comp lib="0" loc="(2040,770)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D3_OUT"/>
     </comp>
-    <comp lib="0" loc="(1940,770)" name="Pin">
+    <comp lib="0" loc="(2060,770)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
       <a name="label" val="X_D3_OUT"/>
       <a name="output" val="true"/>
     </comp>
-    <comp lib="0" loc="(1920,810)" name="Tunnel">
+    <comp lib="0" loc="(2040,810)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_D4_OUT"/>
     </comp>
-    <comp lib="0" loc="(1940,810)" name="Pin">
+    <comp lib="0" loc="(2060,810)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
       <a name="label" val="X_D4_OUT"/>
       <a name="output" val="true"/>
     </comp>
-    <comp lib="0" loc="(1920,880)" name="Tunnel">
+    <comp lib="0" loc="(2040,880)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_NO_ERR"/>
     </comp>
-    <comp lib="5" loc="(1940,880)" name="LED">
+    <comp lib="5" loc="(2060,880)" name="LED">
       <a name="color" val="#22c55e"/>
       <a name="label" val="X_NO_ERR"/>
       <a name="labelloc" val="east"/>
       <a name="offcolor" val="#404040"/>
     </comp>
-    <comp lib="0" loc="(1920,920)" name="Tunnel">
+    <comp lib="0" loc="(2040,920)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SINGLE_ERR"/>
     </comp>
-    <comp lib="5" loc="(1940,920)" name="LED">
+    <comp lib="5" loc="(2060,920)" name="LED">
       <a name="color" val="#f59e0b"/>
       <a name="label" val="X_SINGLE_ERR"/>
       <a name="labelloc" val="east"/>
       <a name="offcolor" val="#404040"/>
     </comp>
-    <comp lib="0" loc="(1920,960)" name="Tunnel">
+    <comp lib="0" loc="(2040,960)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_PARITY_ERR"/>
     </comp>
-    <comp lib="5" loc="(1940,960)" name="LED">
+    <comp lib="5" loc="(2060,960)" name="LED">
       <a name="color" val="#38bdf8"/>
       <a name="label" val="X_PARITY_ERR"/>
       <a name="labelloc" val="east"/>
       <a name="offcolor" val="#404040"/>
     </comp>
-    <comp lib="0" loc="(1920,1000)" name="Tunnel">
+    <comp lib="0" loc="(2040,1000)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_DOUBLE_ERR"/>
     </comp>
-    <comp lib="5" loc="(1940,1000)" name="LED">
+    <comp lib="5" loc="(2060,1000)" name="LED">
       <a name="color" val="#ef4444"/>
       <a name="label" val="X_DOUBLE_ERR"/>
       <a name="labelloc" val="east"/>
       <a name="offcolor" val="#404040"/>
     </comp>
-    <comp lib="0" loc="(1920,1040)" name="Tunnel">
+    <comp lib="0" loc="(2040,1040)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="X_SAFE_VALID"/>
     </comp>
-    <comp lib="5" loc="(1940,1040)" name="LED">
+    <comp lib="5" loc="(2060,1040)" name="LED">
       <a name="color" val="#10b981"/>
       <a name="label" val="X_SAFE_VALID"/>
       <a name="labelloc" val="east"/>
@@ -1618,164 +1518,144 @@
     <wire from="(140,1010)" to="(160,1010)"/>
     <wire from="(140,1040)" to="(160,1040)"/>
     <wire from="(140,1070)" to="(160,1070)"/>
-    <wire from="(340,670)" to="(360,670)"/>
     <wire from="(340,690)" to="(360,690)"/>
-    <wire from="(340,710)" to="(360,710)"/>
-    <wire from="(420,690)" to="(440,690)"/>
-    <wire from="(340,740)" to="(360,740)"/>
-    <wire from="(340,760)" to="(360,760)"/>
-    <wire from="(340,780)" to="(360,780)"/>
-    <wire from="(420,760)" to="(440,760)"/>
+    <wire from="(340,730)" to="(360,730)"/>
+    <wire from="(420,710)" to="(440,710)"/>
     <wire from="(340,810)" to="(360,810)"/>
-    <wire from="(340,830)" to="(360,830)"/>
     <wire from="(340,850)" to="(360,850)"/>
     <wire from="(420,830)" to="(440,830)"/>
-    <wire from="(340,910)" to="(360,910)"/>
-    <wire from="(340,950)" to="(360,950)"/>
-    <wire from="(420,930)" to="(440,930)"/>
-    <wire from="(340,980)" to="(360,980)"/>
-    <wire from="(340,1020)" to="(360,1020)"/>
-    <wire from="(420,1000)" to="(440,1000)"/>
-    <wire from="(340,1050)" to="(360,1050)"/>
-    <wire from="(340,1090)" to="(360,1090)"/>
-    <wire from="(420,1070)" to="(440,1070)"/>
-    <wire from="(500,945)" to="(520,945)"/>
-    <wire from="(500,985)" to="(520,985)"/>
-    <wire from="(580,965)" to="(600,965)"/>
-    <wire from="(500,1030)" to="(520,1030)"/>
-    <wire from="(500,1070)" to="(520,1070)"/>
-    <wire from="(580,1050)" to="(600,1050)"/>
-    <wire from="(650,985)" to="(670,985)"/>
-    <wire from="(650,1025)" to="(670,1025)"/>
-    <wire from="(730,1005)" to="(750,1005)"/>
-    <wire from="(840,670)" to="(860,670)"/>
-    <wire from="(840,710)" to="(860,710)"/>
-    <wire from="(920,690)" to="(940,690)"/>
-    <wire from="(840,735)" to="(860,735)"/>
-    <wire from="(840,775)" to="(860,775)"/>
-    <wire from="(920,755)" to="(940,755)"/>
-    <wire from="(840,800)" to="(860,800)"/>
-    <wire from="(840,840)" to="(860,840)"/>
-    <wire from="(920,820)" to="(940,820)"/>
-    <wire from="(840,865)" to="(860,865)"/>
-    <wire from="(840,905)" to="(860,905)"/>
-    <wire from="(920,885)" to="(940,885)"/>
-    <wire from="(840,930)" to="(860,930)"/>
-    <wire from="(840,970)" to="(860,970)"/>
-    <wire from="(920,950)" to="(940,950)"/>
-    <wire from="(840,995)" to="(860,995)"/>
-    <wire from="(840,1035)" to="(860,1035)"/>
-    <wire from="(920,1015)" to="(940,1015)"/>
-    <wire from="(840,1060)" to="(860,1060)"/>
-    <wire from="(840,1100)" to="(860,1100)"/>
-    <wire from="(920,1080)" to="(940,1080)"/>
-    <wire from="(840,1125)" to="(860,1125)"/>
-    <wire from="(840,1165)" to="(860,1165)"/>
-    <wire from="(920,1145)" to="(940,1145)"/>
-    <wire from="(1120,675)" to="(1140,675)"/>
-    <wire from="(1120,685)" to="(1140,685)"/>
-    <wire from="(1120,705)" to="(1140,705)"/>
-    <wire from="(1120,715)" to="(1140,715)"/>
-    <wire from="(1200,695)" to="(1220,695)"/>
-    <wire from="(1120,765)" to="(1140,765)"/>
-    <wire from="(1120,775)" to="(1140,775)"/>
-    <wire from="(1120,795)" to="(1140,795)"/>
-    <wire from="(1120,805)" to="(1140,805)"/>
-    <wire from="(1200,785)" to="(1220,785)"/>
-    <wire from="(1120,855)" to="(1140,855)"/>
-    <wire from="(1120,865)" to="(1140,865)"/>
-    <wire from="(1120,885)" to="(1140,885)"/>
-    <wire from="(1120,895)" to="(1140,895)"/>
-    <wire from="(1200,875)" to="(1220,875)"/>
-    <wire from="(1120,960)" to="(1140,960)"/>
-    <wire from="(1120,1000)" to="(1140,1000)"/>
-    <wire from="(1200,980)" to="(1220,980)"/>
-    <wire from="(1120,1030)" to="(1140,1030)"/>
-    <wire from="(1120,1070)" to="(1140,1070)"/>
-    <wire from="(1200,1050)" to="(1220,1050)"/>
-    <wire from="(1120,1100)" to="(1140,1100)"/>
-    <wire from="(1120,1140)" to="(1140,1140)"/>
-    <wire from="(1200,1120)" to="(1220,1120)"/>
-    <wire from="(1120,1170)" to="(1140,1170)"/>
-    <wire from="(1120,1210)" to="(1140,1210)"/>
-    <wire from="(1200,1190)" to="(1220,1190)"/>
-    <wire from="(1280,995)" to="(1300,995)"/>
-    <wire from="(1280,1035)" to="(1300,1035)"/>
-    <wire from="(1360,1015)" to="(1380,1015)"/>
-    <wire from="(1280,1135)" to="(1300,1135)"/>
-    <wire from="(1280,1175)" to="(1300,1175)"/>
-    <wire from="(1360,1155)" to="(1380,1155)"/>
-    <wire from="(1430,1065)" to="(1450,1065)"/>
-    <wire from="(1430,1105)" to="(1450,1105)"/>
-    <wire from="(1510,1085)" to="(1530,1085)"/>
-    <wire from="(1400,675)" to="(1420,675)"/>
-    <wire from="(1400,695)" to="(1420,695)"/>
-    <wire from="(1400,715)" to="(1420,715)"/>
-    <wire from="(1470,695)" to="(1490,695)"/>
-    <wire from="(1400,765)" to="(1420,765)"/>
-    <wire from="(1450,765)" to="(1470,765)"/>
-    <wire from="(1400,820)" to="(1420,820)"/>
-    <wire from="(1450,820)" to="(1470,820)"/>
-    <wire from="(1570,670)" to="(1590,670)"/>
-    <wire from="(1570,710)" to="(1590,710)"/>
-    <wire from="(1640,690)" to="(1660,690)"/>
-    <wire from="(1570,740)" to="(1590,740)"/>
-    <wire from="(1570,780)" to="(1590,780)"/>
-    <wire from="(1640,760)" to="(1660,760)"/>
-    <wire from="(1570,810)" to="(1590,810)"/>
-    <wire from="(1570,850)" to="(1590,850)"/>
-    <wire from="(1640,830)" to="(1660,830)"/>
+    <wire from="(520,660)" to="(540,660)"/>
+    <wire from="(520,700)" to="(540,700)"/>
+    <wire from="(600,680)" to="(620,680)"/>
+    <wire from="(520,730)" to="(540,730)"/>
+    <wire from="(520,770)" to="(540,770)"/>
+    <wire from="(600,750)" to="(620,750)"/>
+    <wire from="(520,800)" to="(540,800)"/>
+    <wire from="(520,840)" to="(540,840)"/>
+    <wire from="(600,820)" to="(620,820)"/>
+    <wire from="(520,870)" to="(540,870)"/>
+    <wire from="(520,910)" to="(540,910)"/>
+    <wire from="(600,890)" to="(620,890)"/>
+    <wire from="(780,670)" to="(800,670)"/>
+    <wire from="(780,710)" to="(800,710)"/>
+    <wire from="(860,690)" to="(880,690)"/>
+    <wire from="(780,735)" to="(800,735)"/>
+    <wire from="(780,775)" to="(800,775)"/>
+    <wire from="(860,755)" to="(880,755)"/>
+    <wire from="(780,800)" to="(800,800)"/>
+    <wire from="(780,840)" to="(800,840)"/>
+    <wire from="(860,820)" to="(880,820)"/>
+    <wire from="(780,865)" to="(800,865)"/>
+    <wire from="(780,905)" to="(800,905)"/>
+    <wire from="(860,885)" to="(880,885)"/>
+    <wire from="(780,930)" to="(800,930)"/>
+    <wire from="(780,970)" to="(800,970)"/>
+    <wire from="(860,950)" to="(880,950)"/>
+    <wire from="(780,995)" to="(800,995)"/>
+    <wire from="(780,1035)" to="(800,1035)"/>
+    <wire from="(860,1015)" to="(880,1015)"/>
+    <wire from="(780,1060)" to="(800,1060)"/>
+    <wire from="(780,1100)" to="(800,1100)"/>
+    <wire from="(860,1080)" to="(880,1080)"/>
+    <wire from="(780,1125)" to="(800,1125)"/>
+    <wire from="(780,1165)" to="(800,1165)"/>
+    <wire from="(860,1145)" to="(880,1145)"/>
+    <wire from="(1040,670)" to="(1060,670)"/>
+    <wire from="(1040,710)" to="(1060,710)"/>
+    <wire from="(1120,690)" to="(1140,690)"/>
+    <wire from="(1040,740)" to="(1060,740)"/>
+    <wire from="(1040,780)" to="(1060,780)"/>
+    <wire from="(1120,760)" to="(1140,760)"/>
+    <wire from="(1040,815)" to="(1060,815)"/>
+    <wire from="(1040,855)" to="(1060,855)"/>
+    <wire from="(1120,835)" to="(1140,835)"/>
+    <wire from="(1040,885)" to="(1060,885)"/>
+    <wire from="(1040,925)" to="(1060,925)"/>
+    <wire from="(1120,905)" to="(1140,905)"/>
+    <wire from="(1220,670)" to="(1240,670)"/>
+    <wire from="(1220,690)" to="(1240,690)"/>
+    <wire from="(1220,710)" to="(1240,710)"/>
+    <wire from="(1300,690)" to="(1320,690)"/>
+    <wire from="(1220,745)" to="(1240,745)"/>
+    <wire from="(1220,765)" to="(1240,765)"/>
+    <wire from="(1220,785)" to="(1240,785)"/>
+    <wire from="(1300,765)" to="(1320,765)"/>
+    <wire from="(1220,820)" to="(1240,820)"/>
+    <wire from="(1220,840)" to="(1240,840)"/>
+    <wire from="(1220,860)" to="(1240,860)"/>
+    <wire from="(1300,840)" to="(1320,840)"/>
+    <wire from="(1380,745)" to="(1400,745)"/>
+    <wire from="(1380,765)" to="(1400,765)"/>
+    <wire from="(1380,785)" to="(1400,785)"/>
+    <wire from="(1460,765)" to="(1480,765)"/>
+    <wire from="(1040,1015)" to="(1060,1015)"/>
+    <wire from="(1040,1035)" to="(1060,1035)"/>
+    <wire from="(1040,1055)" to="(1060,1055)"/>
+    <wire from="(1110,1035)" to="(1130,1035)"/>
+    <wire from="(1040,1105)" to="(1060,1105)"/>
+    <wire from="(1090,1105)" to="(1110,1105)"/>
+    <wire from="(1040,1160)" to="(1060,1160)"/>
+    <wire from="(1090,1160)" to="(1110,1160)"/>
+    <wire from="(1210,1010)" to="(1230,1010)"/>
+    <wire from="(1210,1050)" to="(1230,1050)"/>
+    <wire from="(1280,1030)" to="(1300,1030)"/>
+    <wire from="(1210,1080)" to="(1230,1080)"/>
+    <wire from="(1210,1120)" to="(1230,1120)"/>
+    <wire from="(1280,1100)" to="(1300,1100)"/>
+    <wire from="(1210,1150)" to="(1230,1150)"/>
+    <wire from="(1210,1190)" to="(1230,1190)"/>
+    <wire from="(1280,1170)" to="(1300,1170)"/>
+    <wire from="(1210,1220)" to="(1230,1220)"/>
+    <wire from="(1210,1260)" to="(1230,1260)"/>
+    <wire from="(1280,1240)" to="(1300,1240)"/>
+    <wire from="(1390,1240)" to="(1410,1240)"/>
+    <wire from="(1440,1240)" to="(1460,1240)"/>
+    <wire from="(1570,830)" to="(1590,830)"/>
+    <wire from="(1620,830)" to="(1640,830)"/>
     <wire from="(1570,880)" to="(1590,880)"/>
-    <wire from="(1570,920)" to="(1590,920)"/>
-    <wire from="(1640,900)" to="(1660,900)"/>
-    <wire from="(1750,900)" to="(1770,900)"/>
-    <wire from="(1800,900)" to="(1820,900)"/>
-    <wire from="(1390,990)" to="(1410,990)"/>
-    <wire from="(1440,990)" to="(1460,990)"/>
-    <wire from="(1390,1040)" to="(1410,1040)"/>
-    <wire from="(1440,1040)" to="(1460,1040)"/>
-    <wire from="(1390,1090)" to="(1410,1090)"/>
-    <wire from="(1440,1090)" to="(1460,1090)"/>
-    <wire from="(1560,980)" to="(1580,980)"/>
-    <wire from="(1560,990)" to="(1580,990)"/>
-    <wire from="(1560,1010)" to="(1580,1010)"/>
-    <wire from="(1560,1020)" to="(1580,1020)"/>
-    <wire from="(1630,1000)" to="(1650,1000)"/>
-    <wire from="(1560,1050)" to="(1580,1050)"/>
-    <wire from="(1560,1060)" to="(1580,1060)"/>
-    <wire from="(1560,1080)" to="(1580,1080)"/>
-    <wire from="(1560,1090)" to="(1580,1090)"/>
-    <wire from="(1630,1070)" to="(1650,1070)"/>
-    <wire from="(1560,1120)" to="(1580,1120)"/>
-    <wire from="(1560,1130)" to="(1580,1130)"/>
-    <wire from="(1560,1150)" to="(1580,1150)"/>
-    <wire from="(1560,1160)" to="(1580,1160)"/>
-    <wire from="(1630,1140)" to="(1650,1140)"/>
-    <wire from="(1560,1190)" to="(1580,1190)"/>
-    <wire from="(1560,1200)" to="(1580,1200)"/>
-    <wire from="(1560,1220)" to="(1580,1220)"/>
-    <wire from="(1560,1230)" to="(1580,1230)"/>
-    <wire from="(1630,1210)" to="(1650,1210)"/>
-    <wire from="(1720,980)" to="(1740,980)"/>
-    <wire from="(1720,1020)" to="(1740,1020)"/>
-    <wire from="(1800,1000)" to="(1820,1000)"/>
-    <wire from="(1720,1050)" to="(1740,1050)"/>
-    <wire from="(1720,1090)" to="(1740,1090)"/>
-    <wire from="(1800,1070)" to="(1820,1070)"/>
-    <wire from="(1720,1120)" to="(1740,1120)"/>
-    <wire from="(1720,1160)" to="(1740,1160)"/>
-    <wire from="(1800,1140)" to="(1820,1140)"/>
-    <wire from="(1720,1190)" to="(1740,1190)"/>
-    <wire from="(1720,1230)" to="(1740,1230)"/>
-    <wire from="(1800,1210)" to="(1820,1210)"/>
-    <wire from="(1920,690)" to="(1940,690)"/>
-    <wire from="(1920,730)" to="(1940,730)"/>
-    <wire from="(1920,770)" to="(1940,770)"/>
-    <wire from="(1920,810)" to="(1940,810)"/>
-    <wire from="(1920,880)" to="(1940,880)"/>
-    <wire from="(1920,920)" to="(1940,920)"/>
-    <wire from="(1920,960)" to="(1940,960)"/>
-    <wire from="(1920,1000)" to="(1940,1000)"/>
-    <wire from="(1920,1040)" to="(1940,1040)"/>
+    <wire from="(1620,880)" to="(1640,880)"/>
+    <wire from="(1570,930)" to="(1590,930)"/>
+    <wire from="(1620,930)" to="(1640,930)"/>
+    <wire from="(1740,820)" to="(1760,820)"/>
+    <wire from="(1740,830)" to="(1760,830)"/>
+    <wire from="(1740,850)" to="(1760,850)"/>
+    <wire from="(1740,860)" to="(1760,860)"/>
+    <wire from="(1810,840)" to="(1830,840)"/>
+    <wire from="(1740,890)" to="(1760,890)"/>
+    <wire from="(1740,900)" to="(1760,900)"/>
+    <wire from="(1740,920)" to="(1760,920)"/>
+    <wire from="(1740,930)" to="(1760,930)"/>
+    <wire from="(1810,910)" to="(1830,910)"/>
+    <wire from="(1740,960)" to="(1760,960)"/>
+    <wire from="(1740,970)" to="(1760,970)"/>
+    <wire from="(1740,990)" to="(1760,990)"/>
+    <wire from="(1740,1000)" to="(1760,1000)"/>
+    <wire from="(1810,980)" to="(1830,980)"/>
+    <wire from="(1740,1030)" to="(1760,1030)"/>
+    <wire from="(1740,1040)" to="(1760,1040)"/>
+    <wire from="(1740,1060)" to="(1760,1060)"/>
+    <wire from="(1740,1070)" to="(1760,1070)"/>
+    <wire from="(1810,1050)" to="(1830,1050)"/>
+    <wire from="(1900,820)" to="(1920,820)"/>
+    <wire from="(1900,860)" to="(1920,860)"/>
+    <wire from="(1980,840)" to="(2000,840)"/>
+    <wire from="(1900,890)" to="(1920,890)"/>
+    <wire from="(1900,930)" to="(1920,930)"/>
+    <wire from="(1980,910)" to="(2000,910)"/>
+    <wire from="(1900,960)" to="(1920,960)"/>
+    <wire from="(1900,1000)" to="(1920,1000)"/>
+    <wire from="(1980,980)" to="(2000,980)"/>
+    <wire from="(1900,1030)" to="(1920,1030)"/>
+    <wire from="(1900,1070)" to="(1920,1070)"/>
+    <wire from="(1980,1050)" to="(2000,1050)"/>
+    <wire from="(2040,690)" to="(2060,690)"/>
+    <wire from="(2040,730)" to="(2060,730)"/>
+    <wire from="(2040,770)" to="(2060,770)"/>
+    <wire from="(2040,810)" to="(2060,810)"/>
+    <wire from="(2040,880)" to="(2060,880)"/>
+    <wire from="(2040,920)" to="(2060,920)"/>
+    <wire from="(2040,960)" to="(2060,960)"/>
+    <wire from="(2040,1000)" to="(2060,1000)"/>
+    <wire from="(2040,1040)" to="(2060,1040)"/>
   </circuit>
 </project>

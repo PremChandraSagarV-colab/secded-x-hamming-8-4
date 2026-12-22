@@ -10,11 +10,15 @@
     "total_gates": 25,
     "total_gate_inputs": 61,
     "equiv_2in_gates": 39,
+    "xor2_equiv": 26,
+    "est_cmos_transistors": 306,
+    "dag_depth_raw_gates": 6,
+    "dag_depth_2in_tree": 9,
     "pins_in": 11,
     "pins_out": 8,
     "leds": 1
   },
-  "secded_8_4": {
+  "secded_textbook": {
     "file": "SECDED_8_4_Full.circ",
     "counts": {
       "NOT Gate": 6,
@@ -25,6 +29,29 @@
     "total_gates": 46,
     "total_gate_inputs": 104,
     "equiv_2in_gates": 64,
+    "xor2_equiv": 40,
+    "est_cmos_transistors": 484,
+    "dag_depth_raw_gates": 11,
+    "dag_depth_2in_tree": 13,
+    "pins_in": 12,
+    "pins_out": 13,
+    "leds": 5
+  },
+  "secded_optimized": {
+    "file": "SECDED_8_4_Optimized.circ",
+    "counts": {
+      "NOT Gate": 6,
+      "AND Gate": 8,
+      "OR Gate": 1,
+      "XOR Gate": 26
+    },
+    "total_gates": 41,
+    "total_gate_inputs": 89,
+    "equiv_2in_gates": 54,
+    "xor2_equiv": 30,
+    "est_cmos_transistors": 384,
+    "dag_depth_raw_gates": 8,
+    "dag_depth_2in_tree": 11,
     "pins_in": 12,
     "pins_out": 13,
     "leds": 5
@@ -35,26 +62,27 @@
       "NOT Gate": 9,
       "AND Gate": 12,
       "OR Gate": 2,
-      "XOR Gate": 48
+      "XOR Gate": 43
     },
-    "total_gates": 71,
-    "total_gate_inputs": 165,
-    "equiv_2in_gates": 103,
+    "total_gates": 66,
+    "total_gate_inputs": 150,
+    "equiv_2in_gates": 93,
+    "xor2_equiv": 56,
+    "est_cmos_transistors": 690,
+    "dag_depth_raw_gates": 8,
+    "dag_depth_2in_tree": 11,
     "pins_in": 12,
     "pins_out": 8,
     "leds": 6
   },
-  "overhead": {
-    "delta_gates": 21,
-    "pct_gates": 84.0,
-    "delta_equiv_2in": 25,
-    "pct_equiv_2in": 64.1,
-    "delta_gate_inputs": 43,
-    "pct_gate_inputs": 70.5
+  "ablation": {
+    "textbook_vs_hamming_pct_eq2": 64.1,
+    "optimized_vs_hamming_pct_eq2": 38.5,
+    "optimized_vs_textbook_xor2_saved": 10,
+    "optimized_vs_textbook_eq2_saved": 10,
+    "optimized_vs_textbook_pct_eq2_saved": 15.6,
+    "optimized_vs_textbook_cmos_saved": 100,
+    "optimized_vs_textbook_pct_cmos_saved": 20.7
   },
-  "logic_depth_note": {
-    "hamming_7_4_levels": 7,
-    "secded_8_4_levels": 9,
-    "note": "Exact combinational stage count measured from D1..D4 input to D1_OUT..D4_OUT in the balanced 2-input XOR tree implementation (Encoder -> Channel -> Syndrome/Q -> Classifier -> Corrector)."
-  }
+  "model_note": "CMOS transistor counts use a standard static CMOS proxy model (NOT=2T, AND/OR=2n+2T, XOR2=10T). Actual silicon area/power require ASIC/FPGA synthesis."
 }
